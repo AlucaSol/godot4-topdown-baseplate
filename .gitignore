@@ -1,0 +1,9 @@
+.import/
+.godot/
+.export/
+.export_presets.cfg
+workspace/
+*.tmp
+*.log
+
+.vscode/settings.json

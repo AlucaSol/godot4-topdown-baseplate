@@ -1,0 +1,14 @@
+{
+  "name": "astronaut-survival-base",
+  "version": "0.1.0",
+  "description": "Low-poly astronaut wave survival multiplayer baseplate.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stranded Planet</title>
+    <link rel="stylesheet" href="src/ui/styles.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="gameCanvas" width="1280" height="720" aria-label="Game world"></canvas>
+
+      <section id="mainMenu" class="overlay is-visible">
+        <div class="menu-card">
+          <p class="eyebrow">Low Poly Wave Survival</p>
+          <h1>Stranded Planet</h1>
+          <p class="menu-copy">Astronauts have crash-landed on a vibrant alien world. Survive the waves, recover ship parts, and rebuild your way home.</p>
+
+          <label class="field-label">
+            Player name
+            <input id="playerNameInput" type="text" maxlength="18" value="Astronaut">
+          </label>
+
+          <div class="menu-actions">
+            <button id="connectButton" type="button">Connect</button>
+            <button id="readyButton" type="button" disabled>Ready</button>
+          </div>
+
+          <p id="connectionStatus" class="status-text">Not connected</p>
+        </div>
+      </section>
+
+      <aside class="hud-panel">
+        <header>
+          <h2>Mission</h2>
+          <span id="networkStatus">Offline</span>
+        </header>
+
+        <section>
+          <h3>Players</h3>
+          <div id="playerList" class="player-list"></div>
+        </section>
+
+        <section>
+          <h3>Objectives</h3>
+          <ul class="objective-list">
+            <li>Survive alien waves</li>
+            <li>Recover ship parts</li>
+            <li>Repair the crashed ship</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

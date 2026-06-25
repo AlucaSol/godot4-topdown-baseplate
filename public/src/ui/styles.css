@@ -1,0 +1,74 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0f1720;
+  color: #f4f0e6;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; overflow: hidden; }
+button, input { font: inherit; }
+button {
+  border: 0;
+  border-radius: 8px;
+  min-height: 42px;
+  padding: 0 18px;
+  background: #ef8f2f;
+  color: #10151b;
+  font-weight: 900;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+
+#app { position: relative; width: 100vw; height: 100vh; overflow: hidden; background: #172231; }
+#gameCanvas { width: 100%; height: 100%; display: block; background: radial-gradient(circle at center, #263c4a, #111923 70%); }
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: none;
+  place-items: center;
+  padding: 24px;
+  background: rgba(7, 11, 16, 0.72);
+  backdrop-filter: blur(4px);
+  z-index: 10;
+}
+.overlay.is-visible { display: grid; }
+
+.menu-card {
+  width: min(560px, 100%);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 14px;
+  background: rgba(19, 27, 38, 0.95);
+  box-shadow: 0 24px 80px rgba(0,0,0,0.4);
+  padding: 28px;
+}
+.menu-card h1 { margin: 0; font-size: clamp(2.6rem, 8vw, 5rem); line-height: 0.95; letter-spacing: -0.06em; }
+.eyebrow { margin: 0 0 8px; color: #65d4d2; font-weight: 900; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.75rem; }
+.menu-copy { color: #c7d1db; line-height: 1.5; }
+.field-label { display: grid; gap: 8px; margin-top: 18px; color: #c7d1db; font-weight: 800; }
+.field-label input { min-height: 42px; border: 1px solid rgba(255,255,255,0.14); border-radius: 8px; background: #0f1720; color: #f4f0e6; padding: 0 12px; }
+.menu-actions { display: flex; gap: 10px; margin-top: 18px; }
+.status-text { min-height: 20px; color: #9eabb8; }
+
+.hud-panel {
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  width: 300px;
+  display: grid;
+  gap: 12px;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 12px;
+  background: rgba(15, 23, 32, 0.86);
+  padding: 14px;
+  z-index: 3;
+}
+.hud-panel header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.hud-panel h2, .hud-panel h3 { margin: 0; }
+.hud-panel h3 { font-size: 0.9rem; color: #ef8f2f; }
+#networkStatus { color: #65d4d2; font-size: 0.8rem; font-weight: 900; }
+.player-list { display: grid; gap: 8px; margin-top: 8px; }
+.player-row { display: flex; justify-content: space-between; gap: 8px; border-radius: 8px; background: rgba(255,255,255,0.06); padding: 8px; }
+.player-row.is-local { outline: 2px solid #65d4d2; }
+.objective-list { margin: 8px 0 0; padding-left: 18px; color: #c7d1db; }
